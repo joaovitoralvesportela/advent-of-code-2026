@@ -1,7 +1,7 @@
-# Advent of Code 2026
+# 🎄⛄ Advent of Code 2026
 
-Resolução do quebra-cabeça Advent of Code 2026
-
+❄️ Resolução do quebra-cabeça Advent of Code 2026
+❄️ Advent of Code 2026 puzzle solution
 ```text
              L E T    I T
 
