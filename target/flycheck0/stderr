@@ -1,3 +1,2 @@
     Checking adventofcode v0.1.0 (/home/joao-vitor/adventofcode)
-error: could not compile `adventofcode` (bin "dia_03") due to 1 previous error
-warning: build failed, waiting for other jobs to finish...
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
